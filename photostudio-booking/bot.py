@@ -322,7 +322,7 @@ async def confirm_booking(query, context, first_booking_id):
         # Photographer contact info
         photographer_contact = ""
         if first_booking.photographer_choice == 'studio':
-            photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом для обговорення ідеї:</b> @lonkilin"
+            photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом для обговорення ідеї:</b> @yuliiiik_k"
         
         # Payment message
         payment_message = f"""✅ <b>Підтверджено!</b>
