@@ -679,7 +679,7 @@ async def handle_back_to_payment(query, context, booking_id):
         # Photographer contact
         photographer_contact = ""
         if booking.photographer_choice == 'studio':
-            photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом:</b> @lonkilin"
+            photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом:</b> @yuliiiik_k"
         
         payment_message = f"""✅ <b>Підтверджено!</b>
 
@@ -934,7 +934,7 @@ async def handle_photo(update: Update, context):
         # Confirm to client - waiting for verification
         photographer_contact = ""
         if first_booking.photographer_choice == 'studio':
-            photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом для обговорення ідеї:</b> @lonkilin"
+            photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом для обговорення ідеї:</b> @yuliiiik_k"
         
         await update.message.reply_text(
             f"""✅ <b>Квитанцію отримано!</b>
@@ -1095,7 +1095,7 @@ async def confirm_payment_callback(update: Update, context):
         if first_booking.telegram_user_id:
             photographer_contact = ""
             if first_booking.photographer_choice == 'studio':
-                photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом:</b> @lonkilin"
+                photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом:</b> @yuliiiik_k"
             
             confirmation_message = f"""✅ <b>Оплату підтверджено!</b>
 
