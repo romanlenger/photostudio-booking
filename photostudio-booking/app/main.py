@@ -1009,7 +1009,7 @@ async def send_payment_confirmed_notification(
     
     photographer_contact = ""
     if photographer_choice == 'studio':
-        photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом:</b> @lonkilin"
+        photographer_contact = "\n\n💬 <b>Зв'язатись з фотографом:</b> @yuliiiik_k"
     
     message = f"""✅ <b>Оплату підтверджено!</b>
 
